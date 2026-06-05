@@ -1,0 +1,18 @@
+:root {
+  --bg: #16120E;
+  --surface: #1F1812;
+  --ink: #F0E6D6;
+  --muted: #7A6A57;
+  --octo: #A9BFCA;
+  --amber: #D4894A;
+  --blush: #C97060;
+  --border: rgba(240,230,214,0.08);
+  --border-med: rgba(240,230,214,0.13);
+  --blue-card: #141a22;
+  --blue-dark: #111620;
+  --blue-glow: rgba(100,140,200,0.3);
+  --font-cooper: 'CooperBlack', 'Cooper Black', Georgia, serif;
+  --font-rounded: 'Arial Rounded MT Bold', 'Arial Rounded MT', Nunito, sans-serif;
+  --font-comic: 'Comic Sans MS', 'Comic Sans', cursive;
+  --font-body: 'DM Sans', sans-serif;
+}
